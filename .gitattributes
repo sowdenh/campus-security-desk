@@ -1,0 +1,2 @@
+# Keep line endings the same everywhere, so evidence fingerprints match on Windows and Linux.
+* text=auto eol=lf

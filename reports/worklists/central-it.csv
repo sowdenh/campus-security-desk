@@ -1,0 +1,4 @@
+priority,state,host,port,cve,name,fix,due,days_late,notes
+P2,overdue,print-01,445,CVE-2021-34527,PrintNightmare (Windows Print Spooler),Install current Windows updates and let only administrators add printer drivers,2026-10-12,63,exception expired 2026-11-30
+P3,overdue,wiki-app,443,CVE-2016-2183,SWEET32 (3DES ciphers),Turn off 3DES cipher suites,2026-11-04,40,
+P3,open,sso-gateway,22,CVE-2024-6387,regreSSHion (OpenSSH server),Upgrade OpenSSH to 9.8p1 or newer (or the vendor's patched build),2027-01-06,0,

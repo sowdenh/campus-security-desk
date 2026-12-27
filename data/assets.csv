@@ -1,0 +1,14 @@
+host,address,owner,purpose,internet_facing,data_class
+admissions-web,10.20.1.10,Admissions,Application forms website,yes,restricted
+wiki-app,10.20.1.11,Central IT,Staff wiki,yes,internal
+alumni-web,10.20.1.12,Alumni Office,Alumni website,yes,public
+library-search,10.20.1.13,Library,Library catalogue search,yes,public
+sso-gateway,10.20.1.14,Central IT,Single sign-on and VPN logins,yes,restricted
+dc-01,10.20.2.10,Central IT,Domain controller,no,restricted
+hr-files,10.20.2.11,Human Resources,Staff records file server,no,restricted
+print-01,10.20.2.12,Central IT,Print server,no,internal
+backup-01,10.20.2.13,Central IT,Backup server,no,restricted
+genomics-hpc,10.20.3.10,Life Sciences,Research computing login node,yes,internal
+lab-scope-pc,10.20.3.11,Life Sciences,PC attached to a microscope,no,internal
+chem-store,10.20.3.12,Chemistry,Lab inventory server,no,internal
+scan-01,10.20.9.5,Security Operations,Vulnerability scanner,no,internal

@@ -1,0 +1,2 @@
+priority,state,host,port,cve,name,fix,due,days_late,notes
+P1,overdue,unlisted-10-20-3-99,8080,CVE-2021-44228,Log4Shell (Apache Log4j),Upgrade Log4j to 2.17.1 or newer,2026-12-09,5,machine is not in the inventory

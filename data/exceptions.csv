@@ -1,0 +1,3 @@
+host,cve,approved_by,reason,expires
+lab-scope-pc,CVE-2017-0144,Life Sciences director,Microscope software only runs on this Windows version; PC moved to an isolated network,2027-03-31
+print-01,CVE-2021-34527,Central IT director,Printer replacement project,2026-11-30

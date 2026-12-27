@@ -1,0 +1,14 @@
+host,result
+admissions-web,ok
+wiki-app,ok
+alumni-web,ok
+library-search,ok
+sso-gateway,ok
+dc-01,ok
+hr-files,ok
+print-01,ok
+backup-01,ok
+genomics-hpc,ok
+lab-scope-pc,ok
+chem-store,unreachable
+scan-01,ok

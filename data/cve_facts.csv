@@ -1,0 +1,12 @@
+cve,name,cvss,vector,exploited_since,fix
+CVE-2017-0144,EternalBlue (Windows SMBv1),8.8,CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H,2022-02-10,Install the MS17-010 update and turn off SMBv1
+CVE-2020-1472,Zerologon (Windows Netlogon),10.0,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H,2021-11-03,Install current Windows updates on every domain controller
+CVE-2021-34527,PrintNightmare (Windows Print Spooler),8.8,CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H,2021-11-03,Install current Windows updates and let only administrators add printer drivers
+CVE-2021-44228,Log4Shell (Apache Log4j),10.0,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H,2021-12-10,Upgrade Log4j to 2.17.1 or newer
+CVE-2023-22515,Confluence broken access control,9.8,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,2023-10-05,Upgrade Confluence and check for administrator accounts nobody recognises
+CVE-2024-4577,PHP on Windows argument injection,9.8,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,2024-06-12,Upgrade PHP to 8.1.29 / 8.2.20 / 8.3.8 or newer
+CVE-2023-44487,HTTP/2 Rapid Reset,7.5,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H,2023-10-10,Install the web server vendor's update
+CVE-2023-38408,OpenSSH agent forwarding,9.8,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,,Upgrade OpenSSH to 9.3p2 or newer (or the vendor's patched build)
+CVE-2024-6387,regreSSHion (OpenSSH server),8.1,CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H,,Upgrade OpenSSH to 9.8p1 or newer (or the vendor's patched build)
+CVE-2016-2183,SWEET32 (3DES ciphers),7.5,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N,,Turn off 3DES cipher suites
+CVE-2023-48795,Terrapin (SSH handshake),5.9,CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N,,Update SSH on both the server and its clients

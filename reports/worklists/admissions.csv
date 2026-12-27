@@ -1,0 +1,2 @@
+priority,state,host,port,cve,name,fix,due,days_late,notes
+P1,overdue,admissions-web,443,CVE-2024-4577,PHP on Windows argument injection,Upgrade PHP to 8.1.29 / 8.2.20 / 8.3.8 or newer,2026-10-07,68,

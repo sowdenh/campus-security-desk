@@ -1,0 +1,4 @@
+rule,source,destination,reason
+web-exploit,10.20.9.5,*,Security Operations' own vulnerability scanner
+beacon,10.20.1.13,192.0.2.20,Library catalogue checks its vendor for updates every 5 minutes
+large-upload,10.20.2.13,192.0.2.50,Nightly off-site backup

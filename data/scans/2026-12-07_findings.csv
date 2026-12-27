@@ -1,0 +1,11 @@
+host,cve,port
+admissions-web,CVE-2024-4577,443
+wiki-app,CVE-2016-2183,443
+alumni-web,CVE-2023-44487,443
+library-search,CVE-2021-44228,8443
+sso-gateway,CVE-2024-6387,22
+print-01,CVE-2021-34527,445
+genomics-hpc,CVE-2023-38408,22
+genomics-hpc,CVE-2023-48795,22
+lab-scope-pc,CVE-2017-0144,445
+unlisted-10-20-3-99,CVE-2021-44228,8080

@@ -1,0 +1,2 @@
+priority,state,host,port,cve,name,fix,due,days_late,notes
+P1,unconfirmed,hr-files,445,CVE-2017-0144,EternalBlue (Windows SMBv1),Install the MS17-010 update and turn off SMBv1,2026-10-07,68,last scan of this machine: login failed
